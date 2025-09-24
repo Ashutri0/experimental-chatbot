@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+
+.custom-scrollbar::-webkit-scrollbar {
+  @apply w-1.5
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #475569;
+  @apply rounded-br-sm
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+.chat-messages::-webkit-scrollbar {
+  @apply hidden
+}
+
+.chat-messages {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
